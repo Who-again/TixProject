@@ -23,6 +23,7 @@ const buttonVariants = cva(
         link: "text-primary underline-offset-4 hover:underline",
       },
       size: {
+        smSquare: "h-10 w-40 rounded-20 text-[16px] gap-1.5 px-3 has-[>svg]:px-2.5",
         default: "h-9 px-4 py-2 has-[>svg]:px-3",
         sm: "h-10 w-30 rounded-full text-[16px] gap-1.5 px-3 has-[>svg]:px-2.5",
         lg: "h-16 w-50 rounded-full px-6 has-[>svg]:px-4",

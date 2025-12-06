@@ -2,7 +2,6 @@ import Navbar from "@/components/ui/navBar";
 import Footer from "@/components/ui/footer";
 import "./globals.css";
 
-
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -10,8 +9,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body
-      >
+      <body>
         <Navbar />
         {children}
         <Footer />
