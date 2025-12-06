@@ -29,7 +29,7 @@ export default function Navbar() {
             <a href="howmuchrobuxdoesitcost" className="hover:text-gray-600">
               Pricing
             </a>
-            <a href="iwannabuytickets" className="hover:text-gray-600">
+            <a href="ticketPage" className="hover:text-gray-600">
               Buy Tickets
             </a>
           </div>

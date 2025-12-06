@@ -7,7 +7,6 @@ export default function PaymentInfoPage() {
   return (
     <div className="min-h-screen bg-white flex justify-center py-20 font-normal">
       <div className="w-full max-w-[600px] px-6 flex flex-col gap-8">
-        {/* Payment Method Selection */}
         <div className="flex flex-col gap-6">
           <div className="flex justify-between items-start">
             <h1 className="text-3xl font-bold text-black">
@@ -24,7 +23,6 @@ export default function PaymentInfoPage() {
           </div>
 
           <div className="grid grid-cols-3 gap-4">
-            {/* PayPal */}
             <button className="h-12 bg-[#FFC439] rounded border border-gray-200 flex items-center justify-center hover:bg-[#ffb81c] transition-colors">
               <img
                 src="https://upload.wikimedia.org/wikipedia/commons/b/b5/PayPal.svg"
@@ -33,7 +31,6 @@ export default function PaymentInfoPage() {
               />
             </button>
 
-            {/* Apple Pay */}
             <button className="h-12 bg-white rounded border border-gray-300 flex items-center justify-center hover:bg-gray-50 transition-colors">
               <img
                 src="https://upload.wikimedia.org/wikipedia/commons/b/b0/Apple_Pay_logo.svg"
@@ -42,7 +39,6 @@ export default function PaymentInfoPage() {
               />
             </button>
 
-            {/* Google Pay */}
             <button className="h-12 bg-white rounded border border-gray-300 flex items-center justify-center hover:bg-gray-50 transition-colors">
               <img
                 src="https://upload.wikimedia.org/wikipedia/commons/f/f2/Google_Pay_Logo.svg"
@@ -53,18 +49,15 @@ export default function PaymentInfoPage() {
           </div>
         </div>
 
-        {/* Credit/Debit Card Section */}
         <div className="flex flex-col gap-4">
           <h2 className="text-xl font-normal text-black">Credit/Debit Card</h2>
 
-          {/* Cardholder Name */}
           <input
             type="text"
             placeholder="Cardholder Name"
             className="w-full h-12 px-4 border border-gray-400 rounded-md text-lg placeholder:text-gray-400 focus:outline-none focus:border-purple-600"
           />
 
-          {/* Card Number */}
           <div className="relative w-full">
             <div className="absolute left-4 top-1/2 -translate-y-1/2 text-gray-600">
               <CreditCard className="w-8 h-8" strokeWidth={1.5} />
@@ -75,7 +68,6 @@ export default function PaymentInfoPage() {
               className="w-full h-12 pl-14 pr-32 border border-gray-400 rounded-md text-lg placeholder:text-gray-300 focus:outline-none focus:border-purple-600"
             />
             <div className="absolute right-2 top-1/2 -translate-y-1/2 flex gap-1">
-              {/* Payment Icons Placeholder - using simple colored divs/svgs for visual rep */}
               <img
                 src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/American_Express_logo_%282018%29.svg/1200px-American_Express_logo_%282018%29.svg.png"
                 className="h-5 w-auto object-contain"
@@ -99,7 +91,6 @@ export default function PaymentInfoPage() {
             </div>
           </div>
 
-          {/* CVV and Expiry */}
           <div className="flex flex-row gap-4 items-start">
             <input
               type="text"
@@ -117,14 +108,12 @@ export default function PaymentInfoPage() {
             </p>
           </div>
 
-          {/* Registered Address */}
           <input
             type="text"
             placeholder="Registered Address"
             className="w-full h-12 px-4 border border-gray-400 rounded-md text-lg placeholder:text-gray-300 focus:outline-none focus:border-purple-600"
           />
 
-          {/* Save Info Checkbox */}
           <div className="flex items-center gap-2 mt-1">
             <input
               type="checkbox"
@@ -140,9 +129,7 @@ export default function PaymentInfoPage() {
           </div>
         </div>
 
-        {/* Payment Options */}
         <div className="flex flex-col gap-4">
-          {/* Pay Nothing Option */}
           <div className="border border-gray-500 rounded-md p-4 relative">
             <div className="flex items-start gap-3">
               <input
@@ -189,7 +176,6 @@ export default function PaymentInfoPage() {
             </div>
           </div>
 
-          {/* Pay Now Option */}
           <div className="border border-gray-500 rounded-md p-4">
             <div className="flex items-start gap-3">
               <input
@@ -207,7 +193,6 @@ export default function PaymentInfoPage() {
           </div>
         </div>
 
-        {/* Note Section */}
         <div className="flex flex-col gap-2">
           <h2 className="text-xl font-normal text-black border-b border-black pb-1">
             Note
@@ -218,7 +203,6 @@ export default function PaymentInfoPage() {
           />
         </div>
 
-        {/* Footer Button */}
         <div className="flex justify-center mt-4 border-t border-black pt-8">
           <Button className="w-full max-w-[300px] h-14 text-xl font-semibold bg-[#A82FFC] hover:bg-[#902ce0] rounded-lg">
             <Link href="/paymentComplete">Purchase ticket</Link>
