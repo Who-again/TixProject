@@ -9,7 +9,6 @@ import Link from "next/link";
 export default function MainPage() {
   return (
     <>
-      {/* --- HERO SECTION --- */}
       <div className="min-h-screen flex flex-col">
         <section className="flex-1 relative overflow-hidden">
           <div className="absolute inset-0">
@@ -17,18 +16,15 @@ export default function MainPage() {
             <GradientCirclesPurple />
           </div>
 
-          {/* MOBILE: flex-col, px-6, py-10
-            DESKTOP (lg): Restored your original flex-row, px-50, py-30 
-          */}
+          {/* hero */}
           <div className="relative z-10 flex flex-col lg:flex-row items-center justify-between px-6 py-10 lg:px-50 lg:py-30 gap-10 lg:gap-0">
             <div className="flex flex-col text-center lg:text-left">
-              {/* Scaled Text: 36px mobile -> 48px desktop */}
               <h1 className="text-[36px] lg:text-[48px] text-black font-semibold">
                 Tix Is the{" "}
                 <span className="bg-gradient-to-b from-[#71C8FF] to-[#7F1CFF] bg-clip-text text-transparent">
                   #1
                 </span>{" "}
-                ___
+                Event
               </h1>
               <h1 className="text-[36px] lg:text-[48px] text-black font-semibold">
                 Ticketing Platform To
@@ -46,7 +42,6 @@ export default function MainPage() {
                 at an unbelievably affordable price
               </h2>
 
-              {/* Buttons */}
               <div className="relative z-10 flex flex-col sm:flex-row items-center gap-4 lg:gap-10 mt-8 justify-center lg:justify-start w-full">
                 <Button
                   asChild
@@ -71,7 +66,6 @@ export default function MainPage() {
               </div>
             </div>
 
-            {/* Image: w-full on mobile, fixed width on desktop */}
             <div className="flex-shrink-0 w-full lg:w-auto">
               <img
                 src="/TixSoftware.png"
@@ -83,21 +77,12 @@ export default function MainPage() {
         </section>
       </div>
 
-      {/* --- MIDDLE SECTION --- */}
-      {/* MOBILE: h-auto (grows with content) 
-        DESKTOP: Restored fixed h-[2200px] 
-      */}
+      {/* middle sect */}
       <div className="bg-[#FCF6FF] z-10 flex flex-col items-center justify-start lg:justify-center w-full min-h-screen lg:h-[2200px] relative overflow-hidden lg:overflow-visible py-10 lg:py-0">
         <section className="w-full flex justify-center px-4">
-          {/* GLASS CARD
-            MOBILE: relative, w-full, standard margins
-            DESKTOP: Restored absolute, fixed width, negative margin 
-          */}
           <div className="relative lg:absolute z-10 mt-0 lg:-mt-[600px] w-full lg:w-[1486px] min-h-[400px] lg:h-[507px] rounded-[45px]">
-            {/* Background layer */}
             <div className="absolute inset-0 bg-white/50 rounded-[45px] shadow-[0px_20px_35px_0px_rgba(119,119,119,0.25)] border border-purple-400 backdrop-blur-lg" />
 
-            {/* Content Container */}
             <div className="relative p-8 lg:p-0 h-full flex flex-col lg:block items-center lg:items-start text-center lg:text-center gap-6 lg:gap-0">
               <div className="lg:left-[429px] lg:top-[59px] lg:absolute">
                 <span className="text-black text-4xl lg:text-6xl font-semibold font-['Montserrat'] block lg:inline">
@@ -121,15 +106,11 @@ export default function MainPage() {
           </div>
         </section>
 
-        {/* Header Text */}
-        {/* MOBILE: relative, mt-10. DESKTOP: absolute, top-[450px] */}
         <h1 className="text-[32px] lg:text-[48px] text-black font-bold relative lg:absolute lg:top-[450px] mt-10 lg:mt-0 text-center px-4">
           Sell tickets online with <span className="text-[#b794f4]">Tix</span>
         </h1>
 
-        {/* --- IMAGES SECTION --- */}
         <div className="relative w-full mt-10 lg:mt-[50px] px-4 lg:px-0">
-          {/* Row 1 */}
           <div className="flex flex-col lg:flex-row gap-10 lg:px-[100px] mb-10 lg:mb-32 items-center">
             <img
               src="/blastMajor.webp"
@@ -163,8 +144,6 @@ export default function MainPage() {
             </div>
           </div>
 
-          {/* Row 2 */}
-          {/* flex-col-reverse ensures text is above price card on mobile, or swap if you prefer */}
           <div className="flex flex-col-reverse lg:flex-row gap-10 lg:px-[100px] justify-end mt-10 lg:mt-32 items-center">
             <div className="flex flex-col items-center lg:items-end text-center lg:text-right">
               <h1 className="text-[36px] lg:text-[52px] text-black font-semibold">
@@ -188,7 +167,6 @@ export default function MainPage() {
               </Button>
             </div>
 
-            {/* Price Box */}
             <div className="rounded-[30px] w-full lg:w-[750px] h-[300px] lg:h-[536px] bg-gradient-to-tr from-[#A82FFC] to-[#8A38F5] flex flex-col justify-center items-center shadow-2xl">
               <h1 className="font-semibold text-[100px] lg:text-[164px] text-white leading-none">
                 20¢
@@ -201,9 +179,8 @@ export default function MainPage() {
         </div>
       </div>
 
-      {/* --- REVIEW SECTION --- */}
+      {/* review sect */}
       <section className="w-full min-h-screen lg:h-[1600px] flex flex-col items-center justify-start lg:justify-center relative py-10 lg:py-0 px-4">
-        {/* Rating Card (Top Center) */}
         <div className="w-full lg:w-[1486px] min-h-[253px] flex flex-col z-10 relative bg-white/50 shadow-[0px_20px_35px_0px_rgba(119,119,119,0.25)] border border-purple-400 backdrop-blur-lg p-4 item-center justify-center rounded-none lg:rounded-none lg:mb-20">
           <h1 className="text-[36px] lg:text-[48px] text-black font-semibold mx-auto lg:max-h-[64px]">
             Rated
@@ -228,24 +205,18 @@ export default function MainPage() {
           </h1>
         </div>
 
-        {/* --- TESTIMONIALS CONTAINER --- */}
-        {/* We use a max-width container to align items within */}
         <div className="w-full max-w-[1486px] flex flex-col gap-10 lg:gap-0 mt-10 lg:mt-0">
-          {/* CARD 1: TOP (Right Side) */}
-          {/* Mobile: justify-center (Center) | Desktop: justify-end (Right) */}
           <div className="flex w-full justify-center lg:justify-end lg:pr-20">
             <TestimonyCard variant="right" />
           </div>
 
-          {/* CARD 2: BOTTOM (Left Side) */}
-          {/* Mobile: justify-center (Center) | Desktop: justify-start (Left) */}
           <div className="flex w-full justify-center lg:justify-start lg:pl-20">
             <TestimonyCard variant="left" />
           </div>
         </div>
       </section>
 
-      {/* --- FINAL SECTION --- */}
+      {/* final section */}
       <section className="w-full min-h-screen lg:h-[1200px] flex flex-col items-center justify-center relative bg-gradient-to-b from-[#FFFFF] to-[#BE8CFF40] py-10 lg:py-0">
         <h1 className="text-[32px] lg:text-[48px] text-black font-semibold mb-6 text-center text-shadow-[0px_4px_4px_rgba(0,0,0,0.25)]">
           Tix has helped event organizers make

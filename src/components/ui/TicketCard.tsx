@@ -54,7 +54,6 @@ export default function TicketsPage() {
               </div>
             </div>
 
-            {/* divider */}
             <div className="w-[1.5px] bg-purple-400"></div>
 
             {/* right side */}
